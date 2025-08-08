@@ -10,7 +10,7 @@ SZ2: Error-bounded Lossy Compressor for HPC Data
 ## Note on SZ3
 * This repository contains SZ2, the previous generation of the SZ lossy compression framework.
 * SZ3 is the successor to SZ2 and is the recommended version for all new projects. It offers enhanced compression performance, modular design, and expanded API support.
-* For more information and to access the newest version, please visit:  [https://github.com/szcompressor/SZ](https://github.com/szcompressor/SZ)
+* For more information and to access the newest version, please visit:  [https://github.com/szcompressor/SZ3](https://github.com/szcompressor/SZ3)
 
 ## Citations
 **Kindly note: This site contains the implementation of SZ2.x. The most appropriate citations for SZ2 are our ***BigData2018 and IPDPS2017*** papers below**.
